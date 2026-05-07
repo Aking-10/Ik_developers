@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IK Developers – Great Product is built by great teams</title>
+  <link rel="stylesheet" href="styles.css" />
+  <!-- Google Fonts: DM Sans para cuerpo, Manrope para títulos -->
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <!-- Font Awesome para íconos sociales y flechas -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- ============================================================
+       NAVBAR — Barra de navegación fija superior
+  ============================================================ -->
+  <header class="navbar">
+    <div class="navbar__container">
+      <!-- Logo -->
+      <a href="#" class="navbar__logo">Ik developers</a>
+
+      <!-- Menú de navegación -->
+      <nav class="navbar__nav">
+        <ul class="navbar__links">
+          <li><a href="#about">About us</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#cases">Case Studies</a></li>
+          <li><a href="#blog">Blog</a></li>
+          <li><a href="#how">How it Works</a></li>
+          <li><a href="#hire">Hire</a></li>
+        </ul>
+      </nav>
+
+      <!-- Botón CTA -->
+      <a href="#contact" class="btn btn--primary">Contact us</a>
+    </div>
+  </header>
+
+  <!-- ============================================================
+       HERO — Sección principal con texto e ilustración
+  ============================================================ -->
+  <section class="hero" id="about">
+    <div class="hero__container">
+
+      <!-- Columna izquierda: Texto -->
+      <div class="hero__text">
+        <h1 class="hero__title">
+          Great <span class="text--accent">Product</span> is<br />
+          <strong>built by great <span class="text--accent">teams</span></strong>
+        </h1>
+        <p class="hero__subtitle">
+          We help build and manage a team of world-class developers<br />
+          to bring your vision to life
+        </p>
+        <a href="#services" class="btn btn--hero">Let's get started!</a>
+      </div>
+
+      <!-- Columna derecha: Imagen ilustración -->
+      <div class="hero__image">
+        <img
+          src="https://picsum.photos/seed/ikteam/640/480"
+          alt="Equipo de desarrollo de software"
+        />
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============================================================
+       TESTIMONIALS — Sección de testimonios de clientes
+  ============================================================ -->
+  <section class="testimonials" id="cases">
+    <div class="testimonials__container">
+
+      <!-- Título de sección -->
+      <h2 class="section-title">
+        Why customers love<br />
+        <strong>working with us</strong>
+      </h2>
+
+      <!-- Cita del testimonio activo -->
+      <blockquote class="testimonials__quote">
+        Without any doubt I recommend Alcaline Solutions as one of the best web design
+        and digital marketing agencies. One of the best agencies I've came across so far.
+        Wouldn't be hesitated to introduce their work to someone else.
+      </blockquote>
+
+      <!-- Carrusel de avatares -->
+      <div class="testimonials__carousel">
+        <!-- Flecha izquierda -->
+        <button class="carousel__arrow carousel__arrow--left" aria-label="Anterior">
+          <i class="fa-solid fa-arrow-left"></i>
+        </button>
+
+        <!-- Lista de personas -->
+        <div class="testimonials__people">
+
+          <div class="person">
+            <img src="https://picsum.photos/seed/person1/80/80" alt="Romeena De Silva" class="person__avatar" />
+            <div class="person__stars">★★★★★</div>
+            <p class="person__name">Romeena De Silva</p>
+            <span class="person__company">Jonet Cosmetics</span>
+          </div>
+
+          <div class="person">
+            <img src="https://picsum.photos/seed/person2/80/80" alt="Romeena De Silva" class="person__avatar" />
+            <div class="person__stars">★★★★★</div>
+            <p class="person__name">Romeena De Silva</p>
+            <span class="person__company">Jonet Cosmetics</span>
+          </div>
+
+          <!-- Persona activa (más grande, nombre en morado) -->
+          <div class="person person--active">
+            <img src="https://picsum.photos/seed/person3/96/96" alt="Imran Khan" class="person__avatar person__avatar--active" />
+            <div class="person__stars person__stars--active">★★★★★</div>
+            <p class="person__name person__name--active">Imran Khan</p>
+            <span class="person__company person__company--active">Software Engineer</span>
+          </div>
+
+          <div class="person">
+            <img src="https://picsum.photos/seed/person4/80/80" alt="Romeena De Silva" class="person__avatar" />
+            <div class="person__stars">★★★★★</div>
+            <p class="person__name">Romeena De Silva</p>
+            <span class="person__company">Jonet Cosmetics</span>
+          </div>
+
+          <div class="person">
+            <img src="https://picsum.photos/seed/person5/80/80" alt="Romeena De Silva" class="person__avatar" />
+            <div class="person__stars">★★★★★</div>
+            <p class="person__name">Romeena De Silva</p>
+            <span class="person__company">Jonet Cosmetics</span>
+          </div>
+
+        </div>
+
+        <!-- Flecha derecha -->
+        <button class="carousel__arrow carousel__arrow--right" aria-label="Siguiente">
+          <i class="fa-solid fa-arrow-right"></i>
+        </button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============================================================
+       APPROACH — Sección "Our design and development approach"
+  ============================================================ -->
+  <section class="approach" id="services">
+    <div class="approach__container">
+
+      <!-- Título -->
+      <h2 class="section-title">
+        Our design and<br />
+        <strong>development approach</strong>
+      </h2>
+
+      <!-- Grid de tarjetas de enfoque -->
+      <div class="approach__grid">
+
+        <!-- Tarjeta 1 -->
+        <div class="approach-card">
+          <div class="approach-card__icon approach-card__icon--dark">
+            <i class="fa-solid fa-rocket"></i>
+          </div>
+          <div class="approach-card__content">
+            <h3 class="approach-card__title">UX Driven Engineering</h3>
+            <p class="approach-card__text">
+              Unlike other companies, we are a <a href="#" class="services__highlight--black">UX first</a>
+              development company. Projects are driven by designers and they make sure
+              design and experiences translate to code.
+            </p>
+          </div>
+        </div>
+
+        <!-- Tarjeta 2 -->
+        <div class="approach-card">
+          <div class="approach-card__icon approach-card__icon--blue">
+            <i class="fa-solid fa-code"></i>
+          </div>
+          <div class="approach-card__content">
+            <h3 class="approach-card__title">Developing Shared Understanding</h3>
+            <p class="approach-card__text">
+              Unlike other companies, we are a <a href="#" class="services__highlight--blue">UX first</a>
+              development company. Projects are driven by designers and they make sure
+              design and experiences translate to code.
+            </p>
+          </div>
+        </div>
+
+        <!-- Tarjeta 3 -->
+        <div class="approach-card">
+          <div class="approach-card__icon approach-card__icon--pink">
+            <i class="fa-solid fa-chart-line"></i>
+          </div>
+          <div class="approach-card__content">
+            <h3 class="approach-card__title">Proven Experience and Expertise</h3>
+            <p class="approach-card__text">
+              Unlike other companies, we are a <a href="#" class="services__highlight--pink">UX first</a>
+              development company. Projects are driven by designers and they make sure
+              design and experiences translate to code.
+            </p>
+          </div>
+        </div>
+
+        <!-- Tarjeta 4 -->
+        <div class="approach-card">
+          <div class="approach-card__icon approach-card__icon--teal">
+            <i class="fa-solid fa-shield-halved"></i>
+          </div>
+          <div class="approach-card__content">
+            <h3 class="approach-card__title">Security &amp; Intellectual Property (IP)</h3>
+            <p class="approach-card__text">
+              Unlike other companies, we are a <a href="#" class="services__highlight--teal">UX first</a>
+              development company. Projects are driven by designers and they make sure
+              design and experiences translate to code.
+            </p>
+          </div>
+        </div>
+
+        <!-- Tarjeta 5 -->
+        <div class="approach-card">
+          <div class="approach-card__icon approach-card__icon--yellow">
+            <i class="fa-solid fa-check"></i>
+          </div>
+          <div class="approach-card__content">
+            <h3 class="approach-card__title">Code Reviews</h3>
+            <p class="approach-card__text">
+              Unlike other companies, we are a <a href="#" class="services__highlight--yellow">UX first</a>
+              development company. Projects are driven by designers and they make sure
+              design and experiences translate to code.
+            </p>
+          </div>
+        </div>
+
+        <!-- Tarjeta 6 -->
+        <div class="approach-card">
+          <div class="approach-card__icon approach-card__icon--purple">
+            <i class="fa-solid fa-lock"></i>
+          </div>
+          <div class="approach-card__content">
+            <h3 class="approach-card__title">Quality Assurance &amp; Testing</h3>
+            <p class="approach-card__text">
+              Unlike other companies, we are a <a href="#" class="services__highlight--purple">UX first</a>
+              development company. Projects are driven by designers and they make sure
+              design and experiences translate to code.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       RESOURCES — Sección "Featured Resources" (Blog cards)
+  ============================================================ -->
+  <section class="resources" id="blog">
+    <div class="resources__container">
+
+      <!-- Título -->
+      <h2 class="section-title">
+        Featured<br />
+        <strong>Resources</strong>
+      </h2>
+
+      <!-- Grid de 4 tarjetas de recursos -->
+      <div class="resources__grid">
+
+        <article class="resource-card">
+          <img
+            src="https://picsum.photos/seed/code1/400/260"
+            alt="How to Build a Scalable Application"
+            class="resource-card__img"
+          />
+          <h4 class="resource-card__title">
+            How to Build a Scalable Application up to 1 Million Users on AWS
+          </h4>
+          <a href="#" class="resource-card__link">Read More <i class="fa-solid fa-arrow-right"></i></a>
+        </article>
+
+        <article class="resource-card">
+          <img
+            src="https://picsum.photos/seed/code2/400/260"
+            alt="How to Build a Scalable Application"
+            class="resource-card__img"
+          />
+          <h4 class="resource-card__title">
+            How to Build a Scalable Application up to 1 Million Users on AWS
+          </h4>
+          <a href="#" class="resource-card__link">Read More <i class="fa-solid fa-arrow-right"></i></a>
+        </article>
+
+        <article class="resource-card">
+          <img
+            src="https://picsum.photos/seed/code3/400/260"
+            alt="How to Build a Scalable Application"
+            class="resource-card__img"
+          />
+          <h4 class="resource-card__title">
+            How to Build a Scalable Application up to 1 Million Users on AWS
+          </h4>
+          <a href="#" class="resource-card__link">Read More <i class="fa-solid fa-arrow-right"></i></a>
+        </article>
+
+        <article class="resource-card">
+          <img
+            src="https://picsum.photos/seed/code4/400/260"
+            alt="How to Build a Scalable Application"
+            class="resource-card__img"
+          />
+          <h4 class="resource-card__title">
+            How to Build a Scalable Application up to 1 Million Users on AWS
+          </h4>
+          <a href="#" class="resource-card__link">Read More <i class="fa-solid fa-arrow-right"></i></a>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       FOOTER — Pie de página con 3 columnas + barra inferior
+  ============================================================ -->
+<footer class="footer" id="contact">
+  <div class="footer__container">
+
+    <!-- Columna 1: Logo + descripción -->
+    <div class="footer__col footer__col--brand">
+      <p class="footer__logo">Ik developers</p>
+      <p class="footer__desc">
+        Lorem Ipsum is simply dummy text of the printing and typesetting industry.
+      </p>
+    </div>
+
+    <!-- Columna 2: Links de navegación -->
+    <div class="footer__col footer__col--links">
+      <h4 class="footer__heading">Links</h4>
+      <ul class="footer__links">
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#cases">Case Studies</a></li>
+        <li><a href="#how">How it works</a></li>
+        <li><a href="#blog">Blog</a></li>
+        <li><a href="#">Careers</a></li>
+        <li><a href="#">Areas We Serve</a></li>
+      </ul>
+    </div>
+
+    <!-- Columna 3: Contacto -->
+    <div class="footer__col footer__col--contact">
+      <h4 class="footer__heading">Contact us</h4>
+      <p class="footer__contact-text">
+        Lorem Ipsum is simply dummy text of the printing and typesetting industry.
+      </p>
+
+      <p class="footer__phone">+923183561921</p>
+    </div>
+
+    <!-- Columna 4: Redes sociales -->
+    <div class="footer__socials">
+      <a href="#" class="social-icon" aria-label="Facebook">
+        <i class="fa-brands fa-facebook-f"></i>
+      </a>
+
+      <a href="#" class="social-icon" aria-label="Instagram">
+        <i class="fa-brands fa-instagram"></i>
+      </a>
+
+      <a href="#" class="social-icon" aria-label="Twitter">
+        <i class="fa-brands fa-twitter"></i>
+      </a>
+
+      <a href="#" class="social-icon" aria-label="LinkedIn">
+        <i class="fa-brands fa-linkedin-in"></i>
+      </a>
+    </div>
+
+  </div>
+
+  <!-- Barra de copyright inferior -->
+  <div class="footer__bottom">
+    <p>© 2023 Copyright by IK Developers. All rights reserved.</p>
+  </div>
+</footer>
+
+  <!-- No se usa JavaScript: taller solo con HTML + CSS -->
+
+
+
+</body>
+</html>
